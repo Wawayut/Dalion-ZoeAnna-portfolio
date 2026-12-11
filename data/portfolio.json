@@ -1,0 +1,39 @@
+{
+  "personalInfo": {
+    "name": "Zoe Anna E. Dalion",
+    "role": "BS Information Technology Student",
+    "tagline": "You're welcome in advance",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Portrait-style profile image for Zoe Anna E. Dalion",
+    "cta": { "text": "View my projects", "link": "#projects" },
+    "siteTitle": "Zoe Dalion Portfolio",
+    "about": {
+      "intro": "A youngest daughter in the house, and the one who loves adventure and experiments.",
+      "background": "I am a Bachelor of Science in Information Technology student at Caraga State University, building my skills in web development and problem solving.",
+      "interests": ["Playing sports", "Reconnecting with nature", "Adventure and experiments"],
+      "goals": "Dreaming to be better in life and to achieve my goals."
+    }
+  },
+  "socialLinks": [
+    { "label": "GitHub", "url": "https://github.com/Wawayut" },
+    { "label": "Facebook", "url": "https://www.facebook.com/zoeanna.Dals" },
+    { "label": "Email", "url": "mailto:zoeannaecobendalion@gmail.com" }
+  ],
+  "skills": [
+    { "category": "Adaptability & Resilience", "items": ["Emotional Regulation", "Rapid Skill Acquisition", "Constructive Feedback Handling"] },
+    { "category": "Practical & Everyday Life", "items": ["Basic Home & Gear Maintenance", "Culinary Fundamentals", "Situational Awareness & First Aid"] },
+    { "category": "Cognitive & Problem-Solving", "items": ["First-Principles Thinking", "Structured Decision-Making", "Information Synthesis"] }
+  ],
+  "education": [
+    { "institution": "Caraga State University", "program": "Bachelor of Science in Information Technology", "period": "Undergraduate (ongoing)", "year": "2023-present", "description": "Currently studying core IT subjects, including web development." },
+    { "institution": "Tungao National High School", "program": "Senior High School: General Academic Strand (GAS)", "period": "Senior High School", "year": "2021-2023", "description": "Completed the General Academic Strand." },
+    { "institution": "Tungao National High School", "program": "Junior High School", "period": "High School", "year": "2017-2021", "description": "Completed secondary education." },
+    { "institution": "Tungao Central Elementary School", "program": "Elementary Education", "period": "Elementary", "year": "2011-2017", "description": "Completed elementary education." },
+    { "institution": "Christ the King Academy", "program": "Nursery", "period": "Nursery", "year": "2009-2011", "description": "Early childhood education." }
+  ],
+  "projects": [
+    { "title": "JSON-Driven Portfolio Website", "description": "An IT 110 final project that loads profile, skills, education, and project content from JSON using fetch() and renders it dynamically.", "image": "images/project1.jpg", "imageAlt": "Preview of the JSON-driven portfolio website", "technologies": ["HTML5", "CSS3", "JavaScript", "JSON"], "link": "https://github.com/Wawayut/Dalion-ZoeAnna-portfolio" },
+    { "title": "EcoTrace Prototype", "description": "A QR code–enabled web platform prototype that provides transparent product information, promotes local businesses, builds consumer trust, and supports the growth of a sustainable local economy.", "image": "images/project2.jpg", "imageAlt": "EcoTrace platform preview", "technologies": ["HTML5", "CSS3"], "link": "https://www.figma.com/proto/KGqrUxX4Ug2ku6hNzNWycs/EcoTrace-Prototype?node-id=41-180&t=GS9XXSxwadz3yWe0-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1" },
+    { "title": "OwnEase Prototype", "description": "A real-estate prototype project for finding properties to buy or rent across Mindanao. It includes property search and filters, favorites, property comparisons, agent listings, viewing requests, and an owner dashboard. It is currently a frontend prototype using HTML, JavaScript, Tailwind CSS, and mock data.", "image": "images/project3.jpg", "imageAlt": "OwnEase prototype preview", "technologies": ["HTML5", "JavaScript", "Tailwind CSS"], "link": "https://github.com/Wawayut/sending" }
+  ]
+}
