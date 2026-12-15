@@ -72,22 +72,24 @@
   "projects": [
     { "title": "LOOK Library",
      "description": "A book collection manager built for ITE 109 (Systems Integration and Architecture). Search books from the Open Library API, then add them to a personal shelf and track Reading / Completed / Want to Read.",
-      "image": "images/project1.jpg",
+      "image": "images/project1.png",
       "imageAlt": "Look Library preview",
       "technologies": ["HTML5", "CSS3", "JavaScript", "JSON"],
       "link": "https://wawayut.github.io/looklibrary/" },
 
 
     { "title": "EcoTrace Prototype",
-     "description": "A QR code–enabled web platform prototype that provides transparent product information, promotes local businesses, builds consumer trust, and supports the growth of a sustainable local economy.", "image": "images/project2.jpg",
+     "description": "A QR code–enabled web platform prototype that provides transparent product information, promotes local businesses, builds consumer trust, and supports the growth of a sustainable local economy.",
+      "image": "images/project2.png",
       "imageAlt": "EcoTrace platform preview", 
       "technologies": ["HTML5", "CSS3"], 
       "link": "https://www.figma.com/proto/KGqrUxX4Ug2ku6hNzNWycs/EcoTrace-Prototype?node-id=41-180&t=GS9XXSxwadz3yWe0-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1" },
 
     { "title": "OwnEase Prototype",
-     "description": "A real-estate prototype project for finding properties to buy or rent across Mindanao. It includes property search and filters, favorites, property comparisons, agent listings, viewing requests, and an owner dashboard. It is currently a frontend prototype using HTML, JavaScript, Tailwind CSS, and mock data.", "image": "images/project3.jpg",
+     "description": "A real-estate prototype project for finding properties to buy or rent across Mindanao. It includes property search and filters, favorites, property comparisons, agent listings, viewing requests, and an owner dashboard. It is currently a frontend prototype using HTML, JavaScript, Tailwind CSS, and mock data.",
+      "image": "images/project3.png",
       "imageAlt": "OwnEase prototype preview", 
       "technologies": ["HTML5", "JavaScript", "Tailwind CSS"], 
-      "link": "https://github.com/Wawayut/sending" }
+      "link": "https://www.figma.com/make/KstFlU7ZCTmJLbUgj5qI0q/Build-OwnEase-Real-Estate?p=f&t=G242U9ewXfC3oU3i-0" }
   ]
 }
