@@ -75,7 +75,7 @@
       "image": "images/project1.jpg",
       "imageAlt": "Look Library preview",
       "technologies": ["HTML5", "CSS3", "JavaScript", "JSON"],
-      "link": "https://github.com/sunzkizz/look-library.git" },
+      "link": "https://wawayut.github.io/looklibrary/" },
 
     { "title": "EcoTrace Prototype",
      "description": "A QR code–enabled web platform prototype that provides transparent product information, promotes local businesses, builds consumer trust, and supports the growth of a sustainable local economy.", "image": "images/project2.jpg",
