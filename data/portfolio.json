@@ -77,14 +77,6 @@
       "technologies": ["HTML5", "CSS3", "JavaScript", "JSON"],
       "link": "https://wawayut.github.io/looklibrary/" },
 
-    {
-      "title": " MineShelf",
-     "description": "An implementation for LOOK Library using Node.js and Express.js. It provides RESTful API endpoints for managing book collections, including adding, retrieving, updating, and deleting books.",
-      "image": "images/project4.jpg",
-      "imageAlt": "MinShelf preview",
-      "technologies": ["Node.js", "Express.js", "MongoDB"],
-      "link": "https://github.com/Wawayut/sending"
-    },
 
     { "title": "EcoTrace Prototype",
      "description": "A QR code–enabled web platform prototype that provides transparent product information, promotes local businesses, builds consumer trust, and supports the growth of a sustainable local economy.", "image": "images/project2.jpg",
